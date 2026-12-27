@@ -16,13 +16,13 @@ What did the April 2025 tariff shock do to the UK's biggest companies, and how f
 
 | Path | Contents |
 |---|---|
-| [`tariffquake.xlsx`](tariffquake.xlsx) | Data, statistics, monthly summary and charts |
+| [`tariffquake.xlsx`](tariffquake.xlsx) | Statistics, monthly summary, charts and the formulas behind them |
 | [`figures/`](figures) | The four charts as images |
 
-Open the workbook in Excel 2019 or later. Every statistic is a live formula, so replacing the rows on the *Data* sheet updates the results for the same 104 rows.
+Open the workbook in Excel or LibreOffice. The daily prices are not included, because they belong to Investing.com. The results stay in the workbook, with the formula for each one beside them.
 
 ## Limits
 
 Five months is a short window chosen around one event. The index excludes dividends, and correlation doesn't show that low prices caused the heavy trading.
 
-Prices come from [Investing.com](https://www.investing.com/indices/uk-100-historical-data). This is not financial advice.
+The results were calculated from prices on [Investing.com](https://www.investing.com/indices/uk-100-historical-data). Download them there to repeat the analysis. This is not financial advice.
