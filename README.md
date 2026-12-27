@@ -1,4 +1,4 @@
-# Tariffquake
+# Tariffquake: the April 2025 tariff shock and UK shares
 
 What did the April 2025 tariff shock do to the UK's biggest companies, and how fast did the index recover? This Excel workbook analyses 104 trading days, from 1 April to 29 August 2025.
 
